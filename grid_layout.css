@@ -1,0 +1,75 @@
+/* untuk ukuran mobile */
+.container {
+  display: grid;
+  grid-template-areas:
+    "header"
+    "nav"
+    "content"
+    "ads"
+    "footer";
+  grid-template-rows: auto auto 1fr auto auto;
+  padding: 10px;
+  gap: 10px;
+}
+
+header {
+  grid-area: header;
+  background-color: blueviolet;
+  border: solid black 2px;
+}
+
+nav {
+  grid-area: nav;
+  background-color: lightgray;
+  border: solid black 2px;
+}
+
+.content {
+  grid-area: content;
+  background-color: white;
+  border: solid black 2px;
+}
+
+.ads {
+  grid-area: ads;
+  background-color: lightgray;
+  border: solid black 2px;
+}
+
+footer {
+  grid-area: footer;
+  background-color: lightgray;
+  border: solid black 2px;
+}
+
+@media screen and (min-width: 768px) {
+  .container {
+    grid-template-areas:
+      "header header"
+      "nav content"
+      "ads ads"
+      "footer footer";
+
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: auto 1fr auto auto;
+  }
+  header {
+    background-color: blue;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .container {
+    grid-template-areas:
+      "header header heeader"
+      "nav content ads"
+      
+      "footer footer footer";
+
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: auto 1fr auto auto;
+  }
+  header {
+    background-color: rgb(243, 46, 177);
+  }
+}
